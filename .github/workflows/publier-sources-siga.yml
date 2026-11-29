@@ -1,0 +1,27 @@
+name: Ouvrir le téléchargement des sources SIGA vérifiées
+on:
+  push:
+    branches: [main]
+    paths: ['.github/siga-sources/publication.txt']
+permissions: {contents: write}
+jobs:
+  publier:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Contrôler et ouvrir l’accès public
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=game-overtime-siga-sources-1.0.2
+          file=Sources-SIGA-1.0.2.zip
+          expected=$(cat .github/siga-sources/publication.txt)
+          [[ "$expected" =~ ^[0-9a-f]{64}$ ]]
+          gh release download "$tag" --dir "$RUNNER_TEMP/verifie"
+          cd "$RUNNER_TEMP/verifie"
+          echo "$expected  $file" | sha256sum -c -
+          sha256sum -c SHA256SUMS.txt
+          unzip -tq "$file"
+          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false --latest=false
