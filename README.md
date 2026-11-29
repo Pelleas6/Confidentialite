@@ -10,6 +10,9 @@ Site : https://pelleas6.github.io/Confidentialite/
 | Anatomias — Atlas & Quiz | `anatomias/` | https://pelleas6.github.io/Confidentialite/anatomias/ |
 | Sillage | `sillage/` | https://pelleas6.github.io/Confidentialite/sillage/ |
 | Game OverTime | `retro-emulator/` | https://pelleas6.github.io/Confidentialite/retro-emulator/ |
+| Game OverTime SIGA | `game-overtime-siga/` | https://pelleas6.github.io/Confidentialite/game-overtime-siga/ |
+
+Licences, attributions et sources de SIGA : https://pelleas6.github.io/Confidentialite/game-overtime-siga/licences/
 
 Sources et licences de Game OverTime : https://pelleas6.github.io/Confidentialite/retro-emulator/sources/
 

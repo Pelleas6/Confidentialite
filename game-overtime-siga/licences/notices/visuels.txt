@@ -1,0 +1,23 @@
+Photographies des cinq consoles par Evan-Amos. Images réduites et converties en WebP.
+https://commons.wikimedia.org/wiki/File:Sega-Master-System-Set.png
+https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.png
+https://commons.wikimedia.org/wiki/File:Sega-Game-Gear-WB.png
+https://commons.wikimedia.org/wiki/File:Sega-Saturn-Console-Set-Mk1.png
+https://commons.wikimedia.org/wiki/File:Dreamcast-Console-Set.png
+
+Les quatre premières photographies sont dans le domaine public. La photographie Dreamcast d’Evan-Amos et sa version adaptée en WebP sont sous CC BY-SA 3.0 : https://creativecommons.org/licenses/by-sa/3.0/
+
+Présentation : huit jaquettes de jeux fictifs illustrées pour Rétro Emulator. Le visuel « Zéro publicité » est celui de la présentation 1.4.0.
+
+Icône Réglages : Google Material Icons, settings outlined 24 px. Apache License 2.0.
+https://github.com/google/material-design-icons
+https://www.apache.org/licenses/LICENSE-2.0
+
+Icône Actualiser : Google Material Design Icons, navigation/refresh, Apache-2.0. Source : https://github.com/google/material-design-icons/blob/master/src/navigation/refresh/materialicons/24px.svg
+
+Google Material Icons — Apache License 2.0. Icônes officielles non redessinées : close, check, remove, add, screen_rotation, visibility_off, tune, restore, help_outline, delete_outline, more_vert, expand_more, arrow_back, list. Sources : https://github.com/google/material-design-icons/tree/master/src ; fichiers XML ic_*_material avec chemin source individuel.
+
+Recherche de jaquettes : index des cinq dépôts libretro-thumbnails (instantané du 21 novembre 2026, commits dans assets/covers). Images téléchargées à la demande depuis les dépôts publics et leur miroir thumbnails.libretro.com. Les images de jeux restent la propriété de leurs éditeurs. https://github.com/libretro-thumbnails/libretro-thumbnails
+Icônes image/search : Google Material Design Icons, Apache 2.0, https://github.com/google/material-design-icons
+
+Identité OVNI SIGA et film fournis pour cette édition.
