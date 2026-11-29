@@ -1,0 +1,37 @@
+name: Publier les sources de Game OverTime SIGA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/siga-sources/*.json']
+permissions: {contents: write}
+concurrency:
+  group: siga-sources
+  cancel-in-progress: false
+jobs:
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Assembler et contrôler les sources correspondantes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/siga-sources/package.py
+      - name: Vérifier le téléchargement des sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=game-overtime-siga-sources-1.0.2
+          if gh release view "$tag" --json isDraft > "$RUNNER_TEMP/status.json" 2>/dev/null; then
+            test "$(jq -r .isDraft "$RUNNER_TEMP/status.json")" = true
+          else
+            gh release create "$tag" --draft --target "$GITHUB_SHA" --title 'Game OverTime SIGA 1.0.2 · Sources' --notes 'Sources du lecteur Android et des moteurs dans leurs révisions de distribution. Instructions de compilation et licences incluses.'
+          fi
+          (cd "$RUNNER_TEMP/siga-out" && sha256sum -c SHA256SUMS.txt)
+          gh release upload "$tag" "$RUNNER_TEMP"/siga-out/* --clobber
+          gh release download "$tag" --dir "$RUNNER_TEMP/siga-verifie"
+          (cd "$RUNNER_TEMP/siga-verifie" && sha256sum -c SHA256SUMS.txt)
+
