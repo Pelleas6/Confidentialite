@@ -35,9 +35,11 @@
       <li>Supafaust (Super NES) · <a href="notices/supafaust.txt">GNU GPL v2 ou ultérieure</a></li>
       <li>mGBA (Game Boy, Color et Advance) · <a href="notices/mgba.txt">Mozilla Public License 2.0</a></li>
       <li>melonDS (Nintendo DS) · <a href="notices/melonds.txt">GNU GPL v3 ou ultérieure</a>. BIOS de remplacement ARM7/ARM9 de Gilead Kutnick · <a href="notices/drastic_bios_readme.txt">Notice originale</a>.</li>
+      <li>ParaLLEl N64 (Nintendo 64) · <a href="notices/parallel64.txt">Licences, auteurs et révision du moteur</a>.</li>
+      <li>Dolphin (GameCube) · <a href="notices/dolphin.txt">Licences du moteur, des dépendances et des polices</a>.</li>
     </ul>
     <h2>Crédits visuels</h2>
-    <p>Photographies des consoles par Evan-Amos. La photographie de la Super Nintendo, redimensionnée et convertie en WebP, est sous <a href="notices/cc-by-sa.txt">CC BY-SA 3.0</a>. Les cinq autres sont dans le domaine public.</p>
+    <p>Photographies des consoles par Evan-Amos. La photographie de la Super Nintendo, redimensionnée et convertie en WebP, est sous <a href="notices/cc-by-sa.txt">CC BY-SA 3.0</a>. Les sept autres sont dans le domaine public.</p>
     <p>Icônes Google Material sous <a href="notices/apache.txt">Apache 2.0</a> et police Exo 2 sous <a href="notices/exo2.txt">SIL OFL 1.1</a>. <a href="notices/visuels.txt">Attributions et références des visuels</a>.</p>
     <h2>Interface entre le lecteur et les moteurs</h2>
     <p>Chaque moteur est fourni sous forme de bibliothèque native Android. À l’ouverture d’une session, le lecteur charge cette bibliothèque et recherche les points d’entrée libretro, dont <code>retro_run</code> pour l’exécution, <code>retro_serialize</code> pour la capture d’état et <code>retro_get_system_av_info</code> pour les paramètres audiovisuels. Il compare la version d’API annoncée par le moteur à celle attendue par le lecteur. Les échanges audio portent sur des échantillons stéréo signés de 16 bits, transmis par paire gauche-droite ou par bloc de plusieurs paires. La vidéo emprunte une autre fonction de rappel, qui reçoit une adresse mémoire, deux dimensions et un pas de ligne. Pour les commandes, le moteur interroge le lecteur. Les données circulent donc dans des sens différents selon la fonction enregistrée, y compris pendant un même appel à <code>retro_run</code>.</p>
