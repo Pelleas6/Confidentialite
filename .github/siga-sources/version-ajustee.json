@@ -1,0 +1,24 @@
+{
+  "version": "1.0.3",
+  "revision": "c61345b1d8ddaf768461a7185f19006d90380b11",
+  "overlay_sha256": "b51fb9efa17514fd558a448cf0efea5f0e1983ba9373bf64a2e85b70cac7f994",
+  "files": {
+    "app/build.gradle": "7c965043780279e5967c2a571a6d036ccc8427154e1372cc567c02a4bf9d3d2c",
+    "app/proguard-rules.pro": "6d53c6d6554cfc17fc27a0920e3061d420772026aa2404774eb787dea3caf694",
+    "app/src/androidTest/java/app/cartouche/player/FeatureChecks.java": "1af6223a2062f97ef2a55182061740cf2b1ff3a259ed7cab2f010db95ef57edd",
+    "app/src/androidTest/java/app/cartouche/player/GuideChecks.java": "d061a89e66aeff9c3b902ab545ed8e55a4e2323cde51814a1c67dc7c8d38e0c6",
+    "app/src/androidTest/java/app/cartouche/player/RuntimeChecks.java": "67d7404528ae18000b1fe597ab3e8b95922c6fc29f57a0da2e5786c7a50cff43",
+    "app/src/androidTest/java/app/cartouche/player/SegaChecks.java": "827bda2339acc7582f6aa391e6f483b21ee837df500448f4f549d92b8854f24f",
+    "app/src/main/cpp/graphics.hpp": "74905b1137d97487c814c5ae3a0f307fb0bcdc6b9db6b9123a37dcbd1c513e15",
+    "app/src/main/cpp/host.cpp": "8a60e5a815590010e6926f8915296ffa280bce6543932cdcdb3cf77950b7c433",
+    "app/src/main/java/app/cartouche/player/DiscMedia.java": "c8480bc6b1db829f4b0f68415a417f22d1dd6c1d6975ae5d3815834bf0c7e1bc",
+    "app/src/main/java/app/cartouche/player/Engine.java": "241e2ae6d076a8ebfb37d3a69f360c512f337f59be19a6fd3db0e2be326c5daa",
+    "app/src/main/java/app/cartouche/player/GameActivity.java": "2da07b878258bcbe72687875ecc3cc8a943782a0ad91b28e2a84d93e6c6b9d60",
+    "app/src/main/java/app/cartouche/player/GameShelf.java": "92cfe09288f3880496af364cb7f895bae88ddbb55e72f2ed62df54eb949cd2bc",
+    "app/src/main/java/app/cartouche/player/Library.java": "8cac03263a27f5acfd48ce7b1bedeb4fd788dcb9e754a6b96b7cd880ec386285",
+    "app/src/main/java/app/cartouche/player/MainActivity.java": "eb233a6e4b8193094d5817398bd731f4984024df411166a0e3b51d870b4beeaf",
+    "app/src/main/java/app/cartouche/player/RomContent.java": "67eb3667baefd553f0bf239ba96cb20de00cd19a309750ee154492c332877c1e",
+    "app/src/main/java/app/cartouche/player/SaveManagerActivity.java": "c6ad4ee703af87cf6bd50697428d198fb792cf94e4c35b40579801f5f2b3d1b7",
+    "ci/test-device.sh": "6421a6333dec5b0aec63a8ecea96a6702c9793ec983a852474ffab71c1e4d79e"
+  }
+}

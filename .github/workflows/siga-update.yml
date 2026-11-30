@@ -1,0 +1,31 @@
+name: Sources correspondantes SIGA
+on:
+  push:
+    branches: [main]
+    paths: ['.github/siga-sources/version-ajustee.json']
+permissions: {contents: write}
+jobs:
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Assembler et vérifier les sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download game-overtime-siga-sources-1.0.2 -p Sources-SIGA-1.0.2.zip -D source-base
+          python3 .github/siga-sources/update.py
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+          version=$(jq -r .version .github/siga-sources/version-ajustee.json)
+          tag="game-overtime-siga-sources-$version"
+          if gh release view "$tag" --json isDraft > "$RUNNER_TEMP/state" 2>/dev/null; then
+            test "$(jq -r .isDraft "$RUNNER_TEMP/state")" = true
+          else
+            gh release create "$tag" --draft --target "$GITHUB_SHA" --title "Game OverTime SIGA $version · Sources" --notes "Sources correspondantes du lecteur et des trois moteurs, notices et instructions de compilation."
+          fi
+          gh release upload "$tag" dist/* --clobber
+          gh release download "$tag" -D verifie
+          (cd verifie && sha256sum -c SHA256SUMS.txt)
