@@ -1,13 +1,13 @@
 {
   "version": "1.0.5",
-  "revision": "8b75693bdbbfb4f17214cd71774535bfa01c8454",
-  "overlay_sha256": "eeb0419fd1077e5c1ce4e1f79eaee50c92fcd90478e60af637ab835b9b5e4f67",
+  "revision": "84426b6fcb4a399f9fcce81dd37e6832ca7df295",
+  "overlay_sha256": "e2d3f883cce6dbc1ad688dd2129092134bcb85e38136a85fcfd26e03f3d906ff",
   "files": {
     "app/build.gradle": "94f0387daf95b0fc6b45765ed8fae2288e00853ae30a81f10b94db521cdd6c62",
     "app/proguard-rules.pro": "43af47cd65f73d2d4263b2580f0a0f1fcfda94a1db8f06b6da24e00d54f9aa77",
-    "app/src/androidTest/java/app/cartouche/player/FeatureChecks.java": "fd1e73d00073d8d46a9d70411bbf4e08da5de31597b1cb5f00d9a42fc5f924ee",
+    "app/src/androidTest/java/app/cartouche/player/FeatureChecks.java": "57b1fa886e2483a57d0e1c2a2644b9d1171585aff84618e815b8d8287d8c4233",
     "app/src/androidTest/java/app/cartouche/player/GuideChecks.java": "d061a89e66aeff9c3b902ab545ed8e55a4e2323cde51814a1c67dc7c8d38e0c6",
-    "app/src/androidTest/java/app/cartouche/player/RuntimeChecks.java": "13a926c48d9582a4a95847b5a96bd5548e99d7dcd0a4477fc367767185f6db75",
+    "app/src/androidTest/java/app/cartouche/player/RuntimeChecks.java": "ba7b9da231567dfaf55e686c0698448efbc4ad21d8486a603cc9d957efaf1634",
     "app/src/androidTest/java/app/cartouche/player/SegaChecks.java": "0b171cc7a4b2dcead7775f966766ccd4411e2f081c662fe1c4fbde8af43c83e7",
     "app/src/main/assets/i18n/catalog.json": "13396afbecb0ce82c6587e17f73323a86e3e31987566811369ebe3209aef8c6e",
     "app/src/main/cpp/graphics.hpp": "74317b3d41f1b99c7683decb10aaecb6c2421f7f96b2ace906a58daa7268c03c",
@@ -26,7 +26,7 @@
     "app/src/main/java/app/cartouche/player/SaveManagerActivity.java": "22a96785060546d13f026fed7e70638717f26da35d1ca10a3b49f7eff59e1971",
     "ci/AudioRecoveryCheck.java": "5c4b4fdbce14eb44b8d4d1d5602369fdf5731cd7687bd09b2e48f4fd1f633b5e",
     "ci/test-audio-recovery.py": "7be01eb9d8bb06a2047ad0058bd62537c862a0c8197531f87e6d97572ba0e26e",
-    "ci/test-device.sh": "ce015b38f85a9ec4a7a35efa26357011c08f6e00511f19caaeecf03733470427",
+    "ci/test-device.sh": "49b0b23dae5159a8d832a7ccda590f16a3ebbe5a85cdb44c79944458e5b1f27f",
     "ci/test-media/media.tsv": "a66625dcda3fd493deed2feeee99b59c1baf95d873cc42f97790d8998d1838a9",
     "ci/test-media/prepare.py": "26ea648ed9f5bb47356992c43b5645d8fd98945694410878159892d784666a55"
   }
