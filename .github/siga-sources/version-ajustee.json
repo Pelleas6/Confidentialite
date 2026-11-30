@@ -1,14 +1,14 @@
 {
   "version": "1.0.7",
-  "revision": "7815fff0c934a6bcb55dd62fa2df9564a015921c",
-  "overlay_sha256": "0a4819208c9016e3bfc292385199aaa712d00330be74e6cc919c6bc2387db9ba",
+  "revision": "5ada289bd0824745af77ce759e626807089b6ec8",
+  "overlay_sha256": "834886f28c89ea215cb4c4582fce8c77708205ca340d678fca10389df775dabf",
   "files": {
     "app/build.gradle": "f8f3db6449a1d9ed1cf73b74d5417306af932c3e04f1a5b2513eaadca07b30e0",
     "app/proguard-rules.pro": "43af47cd65f73d2d4263b2580f0a0f1fcfda94a1db8f06b6da24e00d54f9aa77",
-    "app/src/androidTest/java/app/cartouche/player/FeatureChecks.java": "adbdaf1c611f1eff26794cbd26608df02315b79f11c16b903eca2542bc04ea61",
-    "app/src/androidTest/java/app/cartouche/player/GuideChecks.java": "54540aacff39c658f409b28fca795bf99ca3928c226017b73eeb563000adcbf5",
+    "app/src/androidTest/java/app/cartouche/player/FeatureChecks.java": "3170f24a4944610b5ec4ad0fc11ad8e808f7887cb1c66f3451a8d1264459a630",
+    "app/src/androidTest/java/app/cartouche/player/GuideChecks.java": "a4af4f8417a7c09ef4a56fe087ea69bf6625224f92333229e4af23c288534fe2",
     "app/src/androidTest/java/app/cartouche/player/RuntimeChecks.java": "ba7b9da231567dfaf55e686c0698448efbc4ad21d8486a603cc9d957efaf1634",
-    "app/src/androidTest/java/app/cartouche/player/SegaChecks.java": "0b171cc7a4b2dcead7775f966766ccd4411e2f081c662fe1c4fbde8af43c83e7",
+    "app/src/androidTest/java/app/cartouche/player/SegaChecks.java": "91b7384e7410e2cfe7184620fab714a02e103020df297a13ba93feb2effa690b",
     "app/src/main/assets/i18n/catalog.json": "13396afbecb0ce82c6587e17f73323a86e3e31987566811369ebe3209aef8c6e",
     "app/src/main/cpp/graphics.hpp": "74317b3d41f1b99c7683decb10aaecb6c2421f7f96b2ace906a58daa7268c03c",
     "app/src/main/cpp/host.cpp": "b48031aa0716d91f50a03289f5184dedbe8cce203a91c37d08c29ca6d527c0b0",
@@ -30,9 +30,10 @@
     "app/src/main/java/app/cartouche/player/SaveManagerActivity.java": "22a96785060546d13f026fed7e70638717f26da35d1ca10a3b49f7eff59e1971",
     "ci/AudioRecoveryCheck.java": "e2892f79c29806ff9af91b696a70bcdaa15e1103f853b4bcc36f311aee49e225",
     "ci/test-audio-recovery.py": "581011e5031591fc7336e9d553930fbed49d636acffbc3e50c17800570ec9211",
-    "ci/test-device.sh": "49b0b23dae5159a8d832a7ccda590f16a3ebbe5a85cdb44c79944458e5b1f27f",
+    "ci/test-device.sh": "9264e09fb1dbd5e3b911e7d01cc2d9cbb45908f71d77e265b44a1dc61dbfe552",
+    "ci/test-media/gear_scene.py": "40f94a29d1e788e03253419a581e967b871f6cb0a1539d42ca4537b8285e1f8a",
     "ci/test-media/media.tsv": "a66625dcda3fd493deed2feeee99b59c1baf95d873cc42f97790d8998d1838a9",
-    "ci/test-media/prepare.py": "26ea648ed9f5bb47356992c43b5645d8fd98945694410878159892d784666a55",
-    "ci/test-notifications.sh": "4c45cda80e9ed0c1ab9063ec7fc2c43fa0199f45b8aae16a949dadc2681364b3"
+    "ci/test-media/prepare.py": "dfda667321bc5e379452f874da8a1fcb00feba3ada5ab7663f0c576e22037dea",
+    "ci/test-notifications.sh": "eaee98b97b8f3a45c2cca99ff16bad5a1f4bd849e4aa119835fedbaf373414e6"
   }
 }
