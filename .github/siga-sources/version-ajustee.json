@@ -1,11 +1,11 @@
 {
   "version": "1.0.4",
-  "revision": "18a3d405bd636847f043d245054270a54fff6d1e",
-  "overlay_sha256": "5160e61afb88ab7233185ea237d6fa5a2d535f02c36a7e4054ee34cf5ce58659",
+  "revision": "33f846c20adb027326e3e803d2e72f2cc5df6187",
+  "overlay_sha256": "66512bbdb96b41f5577d2c54246e5b69cc43eef2b5518c40a73d972267d90fc5",
   "files": {
     "app/build.gradle": "6ae388034f631827329b60cc1212bdeb6c5041aab56eac5e9029bef2c54ca8d5",
     "app/proguard-rules.pro": "43af47cd65f73d2d4263b2580f0a0f1fcfda94a1db8f06b6da24e00d54f9aa77",
-    "app/src/androidTest/java/app/cartouche/player/FeatureChecks.java": "1b455fa3f273faeaeaef11515fd99ccc96fb78ea9efe0124871407cf9dd96071",
+    "app/src/androidTest/java/app/cartouche/player/FeatureChecks.java": "fd1e73d00073d8d46a9d70411bbf4e08da5de31597b1cb5f00d9a42fc5f924ee",
     "app/src/androidTest/java/app/cartouche/player/GuideChecks.java": "d061a89e66aeff9c3b902ab545ed8e55a4e2323cde51814a1c67dc7c8d38e0c6",
     "app/src/androidTest/java/app/cartouche/player/RuntimeChecks.java": "38f124b6a6c4a9c6306245a2a1f7c6f4cdb8e3249c0850c394cd3543e40e43bb",
     "app/src/androidTest/java/app/cartouche/player/SegaChecks.java": "0b171cc7a4b2dcead7775f966766ccd4411e2f081c662fe1c4fbde8af43c83e7",
