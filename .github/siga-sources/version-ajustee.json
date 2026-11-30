@@ -1,7 +1,7 @@
 {
   "version": "1.0.3",
-  "revision": "c61345b1d8ddaf768461a7185f19006d90380b11",
-  "overlay_sha256": "b51fb9efa17514fd558a448cf0efea5f0e1983ba9373bf64a2e85b70cac7f994",
+  "revision": "c440a4f03d8ce27a800a3d1a525a3b01c7e90e41",
+  "overlay_sha256": "337319c4fbbc017297b834cfb7e9ef5cd08dc196e752b3bb591fb597fbd3433f",
   "files": {
     "app/build.gradle": "7c965043780279e5967c2a571a6d036ccc8427154e1372cc567c02a4bf9d3d2c",
     "app/proguard-rules.pro": "6d53c6d6554cfc17fc27a0920e3061d420772026aa2404774eb787dea3caf694",
@@ -16,7 +16,7 @@
     "app/src/main/java/app/cartouche/player/GameActivity.java": "2da07b878258bcbe72687875ecc3cc8a943782a0ad91b28e2a84d93e6c6b9d60",
     "app/src/main/java/app/cartouche/player/GameShelf.java": "92cfe09288f3880496af364cb7f895bae88ddbb55e72f2ed62df54eb949cd2bc",
     "app/src/main/java/app/cartouche/player/Library.java": "8cac03263a27f5acfd48ce7b1bedeb4fd788dcb9e754a6b96b7cd880ec386285",
-    "app/src/main/java/app/cartouche/player/MainActivity.java": "eb233a6e4b8193094d5817398bd731f4984024df411166a0e3b51d870b4beeaf",
+    "app/src/main/java/app/cartouche/player/MainActivity.java": "e430dd01467dc35200a74e4894c88e3c7beacec7471a92e0597f0fe7778c09f7",
     "app/src/main/java/app/cartouche/player/RomContent.java": "67eb3667baefd553f0bf239ba96cb20de00cd19a309750ee154492c332877c1e",
     "app/src/main/java/app/cartouche/player/SaveManagerActivity.java": "c6ad4ee703af87cf6bd50697428d198fb792cf94e4c35b40579801f5f2b3d1b7",
     "ci/test-device.sh": "6421a6333dec5b0aec63a8ecea96a6702c9793ec983a852474ffab71c1e4d79e"

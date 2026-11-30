@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/siga-sources/*.json']
+    paths: ['.github/siga-sources/1.0.2.json']
 permissions: {contents: write}
 concurrency:
   group: siga-sources
@@ -34,4 +34,3 @@ jobs:
           gh release upload "$tag" "$RUNNER_TEMP"/siga-out/* --clobber
           gh release download "$tag" --dir "$RUNNER_TEMP/siga-verifie"
           (cd "$RUNNER_TEMP/siga-verifie" && sha256sum -c SHA256SUMS.txt)
-
