@@ -15,9 +15,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag=game-overtime-siga-sources-1.0.2
-          file=Sources-SIGA-1.0.2.zip
-          expected=$(cat .github/siga-sources/publication.txt)
+          read -r version expected < .github/siga-sources/publication.txt
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="game-overtime-siga-sources-$version"
+          file="Sources-SIGA-$version.zip"
           [[ "$expected" =~ ^[0-9a-f]{64}$ ]]
           gh release download "$tag" --dir "$RUNNER_TEMP/verifie"
           cd "$RUNNER_TEMP/verifie"
