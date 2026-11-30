@@ -25,4 +25,4 @@ jobs:
           echo "$expected  $file" | sha256sum -c -
           sha256sum -c SHA256SUMS.txt
           unzip -tq "$file"
-          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false --latest=false
+          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft=false --latest=false
