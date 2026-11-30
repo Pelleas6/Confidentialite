@@ -1,7 +1,7 @@
 {
   "version": "1.0.5",
-  "revision": "84426b6fcb4a399f9fcce81dd37e6832ca7df295",
-  "overlay_sha256": "e2d3f883cce6dbc1ad688dd2129092134bcb85e38136a85fcfd26e03f3d906ff",
+  "revision": "6d18380bb917a5101ac0f63ac33394c11a7a7aa9",
+  "overlay_sha256": "f463bee4a8fe4b894dc397bc448f7da629aeec035c6057a9f18a1171e54e3930",
   "files": {
     "app/build.gradle": "94f0387daf95b0fc6b45765ed8fae2288e00853ae30a81f10b94db521cdd6c62",
     "app/proguard-rules.pro": "43af47cd65f73d2d4263b2580f0a0f1fcfda94a1db8f06b6da24e00d54f9aa77",
@@ -15,7 +15,7 @@
     "app/src/main/java/app/cartouche/player/DiscMedia.java": "44532f33b2cd255b66cdf6c75132499111280f83367e46c9f6d9e19cfd0c46fb",
     "app/src/main/java/app/cartouche/player/Engine.java": "8fc14abe90dd3c538f8b77c6b3857a61fc6973e333815fb5f89acd9c2e0b906d",
     "app/src/main/java/app/cartouche/player/GameActivity.java": "9a7f149b4e070fc3846dd309dc4885cc956a0722a70e54587a7f53a3a91c5b6d",
-    "app/src/main/java/app/cartouche/player/GameAudio.java": "df3ae69e38e368daddc913fd798bcca17c94307f8b14da5a583afdfd5310f788",
+    "app/src/main/java/app/cartouche/player/GameAudio.java": "1626ec9cd971d85b39420b3843c606c32c7060e2b62e186ac1d94471b1af6d3c",
     "app/src/main/java/app/cartouche/player/GameCache.java": "f69ff25a66b1a2d61c1b9df0f5d1ed946244cc93e0dcb1ec3ad05344b6bed7f2",
     "app/src/main/java/app/cartouche/player/GameShelf.java": "92cfe09288f3880496af364cb7f895bae88ddbb55e72f2ed62df54eb949cd2bc",
     "app/src/main/java/app/cartouche/player/Library.java": "0716186fed98396227d9e14321da0311ac6fb83ffee6b0425e14406cf254768a",
@@ -24,8 +24,8 @@
     "app/src/main/java/app/cartouche/player/RomContent.java": "67eb3667baefd553f0bf239ba96cb20de00cd19a309750ee154492c332877c1e",
     "app/src/main/java/app/cartouche/player/SaveFiles.java": "01fcefea1deb8ff18f5a366102300cbe6505949956357f9b500f1ed59ebb850a",
     "app/src/main/java/app/cartouche/player/SaveManagerActivity.java": "22a96785060546d13f026fed7e70638717f26da35d1ca10a3b49f7eff59e1971",
-    "ci/AudioRecoveryCheck.java": "5c4b4fdbce14eb44b8d4d1d5602369fdf5731cd7687bd09b2e48f4fd1f633b5e",
-    "ci/test-audio-recovery.py": "7be01eb9d8bb06a2047ad0058bd62537c862a0c8197531f87e6d97572ba0e26e",
+    "ci/AudioRecoveryCheck.java": "e2892f79c29806ff9af91b696a70bcdaa15e1103f853b4bcc36f311aee49e225",
+    "ci/test-audio-recovery.py": "581011e5031591fc7336e9d553930fbed49d636acffbc3e50c17800570ec9211",
     "ci/test-device.sh": "49b0b23dae5159a8d832a7ccda590f16a3ebbe5a85cdb44c79944458e5b1f27f",
     "ci/test-media/media.tsv": "a66625dcda3fd493deed2feeee99b59c1baf95d873cc42f97790d8998d1838a9",
     "ci/test-media/prepare.py": "26ea648ed9f5bb47356992c43b5645d8fd98945694410878159892d784666a55"
