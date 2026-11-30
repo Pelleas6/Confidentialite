@@ -40,7 +40,7 @@ with ZipFile(base) as old, ZipFile(delta) as changes, ZipFile(out,'w',compressio
     for name in sorted(changed):
         path = PurePosixPath(name)
         assert not path.is_absolute() and '..' not in path.parts
-        assert name.startswith(('app/src/main/java/', 'app/src/main/cpp/', 'app/src/androidTest/java/')) or name in ('app/build.gradle','app/proguard-rules.pro','ci/test-device.sh')
+        assert name.startswith(('app/src/main/java/', 'app/src/main/cpp/', 'app/src/androidTest/java/')) or name in ('app/src/main/assets/i18n/catalog.json','app/build.gradle','app/proguard-rules.pro','ci/test-device.sh')
         contents=changes.read(name)
         assert hashlib.sha256(contents).hexdigest()==recipe['files'][name]
         info=changes.getinfo(name)
