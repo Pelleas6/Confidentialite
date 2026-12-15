@@ -14,7 +14,7 @@
 a{color:var(--mint);text-underline-offset:4px}a:hover{color:#fff}a:focus-visible{outline:3px solid var(--mint);outline-offset:6px;border-radius:3px}.skip{position:absolute;top:-100px;left:20px;z-index:5;padding:10px 20px;background:var(--mint);color:var(--bg)}.skip:focus{top:12px}
 .wrap{max-width:1120px;margin:auto;padding-inline:44px}
 header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:29px;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:13px;font-size:25px;font-weight:650;letter-spacing:-1px}.brand svg{width:36px;height:43px;color:var(--mint)}.brand small{display:block;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;line-height:1.4;font-weight:500;color:var(--muted)}
+.brand{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:13px;font-size:25px;font-weight:650;letter-spacing:-1px}.brand svg{width:36px;height:43px;color:var(--mint)}.brand small{display:block;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;line-height:1.4;font-weight:500;color:var(--muted)}
 .header-label{font-size:12px;color:var(--muted);letter-spacing:.08em}
 .hero{padding:64px 0 42px;position:relative}.eyebrow{display:flex;align-items:center;gap:9px;margin:0 0 20px;color:var(--mint);font-size:11px;font-weight:650;letter-spacing:2px;text-transform:uppercase}.eyebrow::before{content:"";width:23px;height:1px;background:var(--mint)}
 h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(42px,6vw,72px);line-height:1.05;font-weight:400;letter-spacing:-2.2px;margin:0;max-width:800px}
@@ -30,7 +30,7 @@ p{margin:0 0 13px}section p{color:#c4d2d0;font-size:15px}section p:last-child{ma
 .note{background:#10292b;border-left:2px solid var(--mint);padding:15px 19px;margin-top:19px;border-radius:0 9px 9px 0}.note p{font-size:14px}
 .actions{display:grid;gap:14px;margin-top:18px}.action{padding:17px 20px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.action h3{font-size:14px;margin:0 0 5px;color:var(--mint);font-weight:600}.action p{font-size:14px}
 .contact{padding:26px 28px;border:1px solid #39564f;background:linear-gradient(115deg,#193b34,#122a30);border-radius:18px;margin:0 0 36px}.contact h2{font-size:22px;margin:0 0 8px;font-weight:500}.contact p{color:#c4d2d0;font-size:14px}.contact a{display:inline-flex;gap:18px;align-items:center;font-size:clamp(15px,2.5vw,20px);font-weight:550;overflow-wrap:anywhere}.contact svg{width:20px;height:20px;flex-shrink:0}
-footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-block:23px 34px;margin-top:20px;font-size:12px;color:var(--muted)}footer a{color:var(--muted);text-decoration:none}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-block:23px 34px;margin-top:20px;font-size:12px;color:var(--muted)}footer a{color:var(--muted);text-decoration:none}
 @media(max-width:780px){.wrap{padding-inline:24px}.header-label{display:none}.hero{padding-top:42px}.commitments{margin-bottom:35px}.commitment{padding:18px 12px;gap:8px;flex-direction:column;align-items:flex-start}.commitment b{font-size:12px}.layout{grid-template-columns:1fr;gap:32px}nav{position:static;border-bottom:1px solid var(--line);padding-bottom:20px}.nav-links{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.nav-title{margin-bottom:10px}nav a{padding:7px 0;font-size:12px}.section-title h2{font-size:21px}section{padding-bottom:25px;margin-bottom:27px}}
 @media(max-width:380px){.wrap{padding-inline:18px}h1{font-size:40px;letter-spacing:-1.7px}.commitment{padding-inline:9px}.contact{padding:22px 18px}.brand{font-size:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -41,7 +41,7 @@ footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid 
 <a class="skip" href="#contenu">Aller au contenu</a>
 <div class="wrap">
 <header>
-<div class="brand"><svg viewBox="0 0 36 43" fill="none" aria-hidden="true"><path d="M18 2 33 10v20L18 41 3 30V10Z" stroke="currentColor" stroke-width="1.2"/><path d="M18 8v26M11 14l14 15M25 14 11 29M10 20h16" stroke="currentColor" stroke-width="1.1" opacity=".65"/><circle cx="18" cy="20" r="4" fill="#99deca"/></svg><div>anatomias<small>Atlas &amp; Quiz</small></div></div>
+<a class="brand" href="https://pelleas6.github.io/sites_app_android/anatomias/" aria-label="Retour au site Anatomias"><svg viewBox="0 0 36 43" fill="none" aria-hidden="true"><path d="M18 2 33 10v20L18 41 3 30V10Z" stroke="currentColor" stroke-width="1.2"/><path d="M18 8v26M11 14l14 15M25 14 11 29M10 20h16" stroke="currentColor" stroke-width="1.1" opacity=".65"/><circle cx="18" cy="20" r="4" fill="#99deca"/></svg><div>anatomias<small>Atlas &amp; Quiz</small></div></a>
 <span class="header-label">VOS DONNÉES, EN TOUTE CLARTÉ</span>
 </header>
 <main id="contenu">
@@ -49,7 +49,7 @@ footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid 
 <p class="eyebrow">Anatomias — Atlas &amp; Quiz</p>
 <h1>Politique de<br><span>confidentialité.</span></h1>
 <p class="intro">Ce qui est enregistré, ce qui peut être partagé et comment supprimer vos données.</p>
-<p class="meta">Mise à jour le <time datetime="2026-11-10">10 novembre 2026</time></p>
+<p class="meta">Mise à jour le <time datetime="2026-12-15">15 décembre 2026</time></p>
 </div>
 <div class="commitments" aria-label="Fonctionnement de l’application">
 <div class="commitment"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg><b>Apprentissage hors ligne</b></div>
@@ -73,14 +73,14 @@ footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid 
 </section>
 <section id="sauvegarde"><div class="section-title"><span class="number">02</span><h2>Sauvegarde Android</h2></div>
 <p>Si la sauvegarde du téléphone est activée, Android peut copier votre progression et certaines préférences dans le service de sauvegarde choisi, ou les transférer vers un autre appareil. Une restauration peut avoir lieu après une réinstallation.</p>
-<p>Cette opération dépend des réglages et des services du téléphone. <strong>L’éditeur ne reçoit pas cette sauvegarde.</strong> Les préférences de notification et l’identifiant de partage sont exclus de la sauvegarde configurée par l’application.</p>
+<p>Cette opération dépend des réglages et des services du téléphone. <strong>L’éditeur ne reçoit pas cette sauvegarde.</strong> La sauvegarde configurée par l’application exclut les préférences de notification et, pour les versions qui l’utilisent, l’identifiant de partage.</p>
 </section>
 <section id="notifications"><div class="section-title"><span class="number">03</span><h2>Notifications</h2></div>
 <p>Avec votre autorisation, des rappels sont programmés sur le téléphone pour reprendre une fiche ou revenir après une période d’inactivité. La dernière activité, la fiche concernée et vos choix restent enregistrés localement.</p>
 <p>Vous pouvez désactiver chaque rappel dans les réglages d’Anatomias, ou toutes les notifications dans les paramètres Android.</p>
 </section>
 <section id="partage"><div class="section-title"><span class="number">04</span><h2>Partage et services externes</h2></div>
-<p><strong>Partager l’application :</strong> l’application de messagerie ou le réseau social que vous choisissez reçoit le texte et le lien partagés. Ce lien contient un identifiant aléatoire propre à l’installation, sans nom ni adresse e-mail. L’éditeur n’exploite aucun serveur de suivi des parrainages.</p>
+<p><strong>Partager l’application :</strong> l’application de messagerie ou le réseau social que vous choisissez reçoit le texte et le lien partagés. Selon la version, le lien peut contenir un identifiant aléatoire propre à l’installation, sans nom ni adresse e-mail. L’éditeur n’exploite aucun serveur de suivi des parrainages. Dans les versions qui proposent de défier un ami, le lien de défi utilise une campagne commune, sans identifiant personnel. Le score et le thème figurent dans le message proposé, uniquement si vous choisissez de le partager.</p>
 <p><strong>Noter ou acheter l’application :</strong> Google Play traite les avis, les achats et les informations nécessaires à son service selon ses propres règles. Anatomias n’accède pas à vos coordonnées bancaires.</p>
 <p><strong>Contacter l’assistance ou suggérer un intitulé :</strong> votre messagerie s’ouvre et vous choisissez d’envoyer le message. L’éditeur reçoit alors votre adresse, son contenu et les éventuelles pièces jointes, uniquement pour traiter votre demande. N’y joignez pas de données médicales. La messagerie d’assistance utilise Gmail.</p>
 <p>Les services externes appliquent leurs politiques, notamment la <a href="https://policies.google.com/privacy?hl=fr">politique de confidentialité de Google</a>. Ils peuvent traiter des données hors de votre pays.</p>
@@ -99,13 +99,14 @@ footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid 
 </section>
 <section id="site"><div class="section-title"><span class="number">07</span><h2>Cette page web</h2></div>
 <p>Cette page est hébergée par GitHub Pages. Elle ne contient ni formulaire, ni publicité, ni outil de mesure d’audience, et ne dépose pas de cookie applicatif. GitHub peut traiter des informations techniques de connexion, notamment l’adresse IP, pour fournir et sécuriser l’hébergement, selon sa <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">politique de confidentialité</a>.</p>
+<p>La <a href="https://pelleas6.github.io/sites_app_android/anatomias/">vitrine Anatomias</a> propose un quiz gratuit. Le score reste dans le navigateur. Sa rubrique « Mesure d’audience » présente les statistiques de consultation, de fin du quiz et de clic vers Google Play, ainsi que l’option pour désactiver la mesure.</p>
 <p>Cette politique sera actualisée si les pratiques de l’application évoluent. La date ci-dessus indique sa dernière mise à jour.</p>
 </section>
 <div class="contact" id="contact"><h2>Une question sur vos données ?</h2><p>Contact de l’éditeur d’Anatomias et demandes relatives à la confidentialité :</p><a href="mailto:ovnis.app@gmail.com">ovnis.app@gmail.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
 </article>
 </div>
 </main>
-<footer><span>Anatomias — Atlas &amp; Quiz</span><a href="#contenu">Haut de page ↑</a></footer>
+<footer><a href="https://pelleas6.github.io/sites_app_android/anatomias/">← Retour au site Anatomias</a><a href="#contenu">Haut de page ↑</a></footer>
 </div>
 </body>
 </html>
