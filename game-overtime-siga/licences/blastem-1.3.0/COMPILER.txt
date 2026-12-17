@@ -1,0 +1,38 @@
+BlastEm pour Game OverTime – Pixel Rétro 1.3.0
+Modifications du 17 décembre 2026, OVNIS.APP. Licence GNU GPL v3 ou ultérieure.
+
+Les commandes ci-dessous reconstruisent le moteur libblastem.so uniquement.
+Les sources amont incluent les fichiers de licence des bibliothèques embarquées.
+La modification s’applique à libblastem.c. Le code des autres moteurs reste inchangé.
+
+Environnement de compilation
+Linux x86-64, GNU Make, Git, Python 3, outils de compilation, Android NDK
+28.2.13676358 sous $ANDROID_HOME/ndk. La cible minimale est Android API 26.
+Placer blastem.patch dans un dossier vide, ouvrir un terminal dans ce dossier
+et lancer les commandes ci-dessous. La variable platform sélectionne le bon
+compilateur du NDK. ABI=portable choisit les processeurs sans compilation JIT.
+
+sha256sum blastem.patch
+# 7721b7ec1a999c9cb7d17dfff791f96616e5e21e19a57d9ab8037a28d032ce3c
+
+for platform in android-arm64 android-x86_64; do
+  (
+    set -eu
+    mkdir "$platform"
+    cd "$platform"
+    git init -q
+    git fetch --depth=1 https://github.com/libretro/blastem.git b910633a2564a167939891c1c66b8b8de0c6f22f
+    git checkout --detach FETCH_HEAD
+    test "$(git rev-parse HEAD)" = "b910633a2564a167939891c1c66b8b8de0c6f22f"
+    git apply ../blastem.patch
+    echo '58538294814a92f7ef8f241ff53a077ad5307c4379c3162f5dba25da655428fc  libblastem.c' | sha256sum -c -
+    make -f Makefile.libretro ABI=portable -j3 platform="$platform" ANDROID_API=26 NOLTO=1 \
+      NDK_LLVM="$ANDROID_HOME/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64" \
+      LIBLDFLAGS="-Wl,-z,defs -Wl,--version-script=link.T -Wl,-Bsymbolic -Wl,-z,max-page-size=16384 -Wl,--build-id=sha1"
+    cp blastem_libretro_android.so libblastem.so
+  ) || exit 1
+done
+
+Le dossier android-arm64 produit la bibliothèque arm64-v8a.
+Le dossier android-x86_64 produit la bibliothèque x86_64.
+Les fichiers non dépouillés conservent la table des symboles avant le traitement Android.
