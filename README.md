@@ -9,6 +9,7 @@ Site : https://pelleas6.github.io/Confidentialite/
 | Rivage | `rivage/` | https://pelleas6.github.io/Confidentialite/rivage/ |
 | Anatomias — Atlas & Quiz | `anatomias/` | https://pelleas6.github.io/Confidentialite/anatomias/ |
 | Sillage | `sillage/` | https://pelleas6.github.io/Confidentialite/sillage/ |
+| Game OverTime Lite | `game-overtime-lite/` | https://pelleas6.github.io/Confidentialite/game-overtime-lite/ |
 | Game OverTime | `retro-emulator/` | https://pelleas6.github.io/Confidentialite/retro-emulator/ |
 | Game OverTime SIGA | `game-overtime-siga/` | https://pelleas6.github.io/Confidentialite/game-overtime-siga/ |
 
